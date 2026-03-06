@@ -159,7 +159,7 @@ NOTES:
  *   Rating: 1
  */
 int tmin(void) {
-  return 1<<31;
+  return 2;
 }
 /* 
  * upperBits - pads n upper bits with 1's
